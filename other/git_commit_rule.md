@@ -1,5 +1,17 @@
-## Format
-< Type >( Range ): < Description >
+## Description
+### Format
+```
+<Type>(Scope)
+```
+```
+<Type>(Scope): <Clear & concise description>
+```
+```
+<Type>(Scope): <Clear & concise description>
+* XXX
+* XXX
+...
+```
 ### Types
 * `feat` add a new feature
 * `fix` fix a bug
@@ -9,4 +21,18 @@
 * `test` update test files
 * `refactor` refactor code (no feature, no bug fix)
 ### Scope
-* `doc` project description files like `README.md` and protocol/spec files
+The scope of this project(repository).
+For example `doc`, `cli`, `service` etc.
+
+## Few-Shot
+```
+doc(post.java.minecraft.key_class)
+```
+```
+feat(cli): implement root layer option `--version`
+```
+```
+test(test_cli): check print javas & instance table
+* Exit code
+* Section heading order
+```
