@@ -22,6 +22,17 @@
 註冊原版方塊物品和方塊
 * `net.minecraft.world.level.block`
 
+## 實體
+### EntityTypeIds
+註冊原版實體的 ID
+* `net.minecraft.world.entity`
+### EntityTypes
+註冊原版實體
+* `net.minecraft.world.entity`
+### ModelLayers
+註冊原版模型圖層
+* `net.minecraft.client.model.geom`
+
 ## 標籤
 ### ItemTags
 註冊原版物品的標籤

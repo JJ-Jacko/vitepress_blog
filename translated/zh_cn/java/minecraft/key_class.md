@@ -22,6 +22,17 @@
 注册原版方块物品和方块  
 * `net.minecraft.world.level.block`
 
+## 实体
+### EntityTypeIds
+注册原版实体的 ID
+* `net.minecraft.world.entity`
+### EntityTypes
+注册原版实体
+* `net.minecraft.world.entity`
+### ModelLayers
+注册原版模型图层
+* `net.minecraft.client.model.geom`
+
 ## 标签
 ### ItemTags
 注册原版物品的标签

@@ -22,6 +22,17 @@ Register vanilla blocks ids.
 Register vanilla block items and blocks.
 * `net.minecraft.world.level.block`
 
+## Entities
+### EntityTypeIds
+Register vanilla entity ids.
+* `net.minecraft.world.entity`
+### EntityTypes
+Register vanilla entities.
+* `net.minecraft.world.entity`
+### ModelLayers
+Register vanilla model layers.
+* `net.minecraft.client.model.geom`
+
 ## Tags
 ### ItemTags
 Register vanilla item tags.
