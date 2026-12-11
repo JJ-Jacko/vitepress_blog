@@ -1,11 +1,11 @@
 ## Item
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | ItemIds | net.minecraft.references | Register items ids |
 | Items | net.minecraft.world.item | Register items |
 
 ## Block
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | BlockItemIds | net.minecraft.references | Register block items ids |
 | BlockIds | net.minecraft.references | Register blocks ids |
@@ -17,25 +17,25 @@
 :::
 
 ## Entity
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | EntityTypeIds | net.minecraft.world.entity | Register entity ids |
 | EntityTypes | net.minecraft.world.entity | Register entities |
 | ModelLayers | net.minecraft.client.model.geom | Register model layers |
 
 ## Tag
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | ItemTags | net.minecraft.tags | Register item tags |
 | BlockTags | net.minecraft.tags | Register block tags |
 
 ## Other
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | VillagerTrades | net.minecraft.world.item.trading | Register villager trades |
 
 ## Generator
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | ItemModelGenerators | net.minecraft.client.data.models | Generate item models |
 | BlockModelGenerators | net.minecraft.client.data.models | Generate block models |
@@ -47,6 +47,6 @@
 | CreativeModeTabs | net.minecraft.world.item | Generate creative mode tabs |
 
 ## Component
-| Class | Package | Description |
+| Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- |
 | DataComponents | net.minecraft.core.component | Register components |

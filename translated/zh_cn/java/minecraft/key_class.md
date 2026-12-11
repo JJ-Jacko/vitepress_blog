@@ -1,11 +1,11 @@
 ## 物品
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | ItemIds | net.minecraft.references | 注册物品的 ID |
 | Items | net.minecraft.world.item | 注册物品 |
 
 ## 方块
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | BlockItemIds | net.minecraft.references | 注册方块物品的 ID |
 | BlockIds | net.minecraft.references | 注册方块的 ID |
@@ -17,25 +17,25 @@
 :::
 
 ## 实体
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | EntityTypeIds | net.minecraft.world.entity | 注册实体的 ID |
 | EntityTypes | net.minecraft.world.entity | 注册实体 |
 | ModelLayers | net.minecraft.client.model.geom | 注册模型图层 |
 
 ## 标签
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | ItemTags | net.minecraft.tags | 注册物品的标签 |
 | BlockTags | net.minecraft.tags | 注册方块的标签 |
 
 ## 其他
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | VillagerTrades | net.minecraft.world.item.trading | 注册村民交易 |
 
 ## 生成器
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | ItemModelGenerators | net.minecraft.client.data.models | 生成物品模型 |
 | BlockModelGenerators | net.minecraft.client.data.models | 生成方块模型 |
@@ -47,6 +47,6 @@
 | CreativeModeTabs | net.minecraft.world.item | 生成创造模式物品栏 |
 
 ## 组件
-| 类 | 包名 | 描述 |
+| 原版类 | 原版包名 | 描述 |
 | --- | --- | --- |
 | DataComponents | net.minecraft.core.component | 注册组件 |
