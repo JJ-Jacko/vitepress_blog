@@ -1,78 +1,52 @@
 ## Items
-### ItemIds
-Register vanilla items ids.
-* `net.minecraft.references`
-### Items
-Register vanilla items.
-* `net.minecraft.world.item`
+| Class | Package | Description |
+| --- | --- | --- |
+| ItemIds | net.minecraft.references | Register vanilla items ids |
+| Items | net.minecraft.world.item | Register vanilla items |
 
 ## Blocks
+| Class | Package | Description |
+| --- | --- | --- |
+| BlockItemIds | net.minecraft.references | Register vanilla block items ids |
+| BlockIds | net.minecraft.references | Register vanilla blocks ids |
+| Blocks | net.minecraft.world.level.block | Register vanilla block items and blocks |
 ::: tip
 * `BlockItemIds` contains the IDs of block items, which allow players to obtain and place most blocks.
 * `BlockIds` contains the IDs of blocks themselves, including blocks without a corresponding block item,
     such as water, lava, and fire.
 :::
-### BlockItemIds
-Register vanilla block items ids.
-* `net.minecraft.references`
-### BlockIds
-Register vanilla blocks ids.
-* `net.minecraft.references`
-### Blocks
-Register vanilla block items and blocks.
-* `net.minecraft.world.level.block`
 
 ## Entities
-### EntityTypeIds
-Register vanilla entity ids.
-* `net.minecraft.world.entity`
-### EntityTypes
-Register vanilla entities.
-* `net.minecraft.world.entity`
-### ModelLayers
-Register vanilla model layers.
-* `net.minecraft.client.model.geom`
+| Class | Package | Description |
+| --- | --- | --- |
+| EntityTypeIds | net.minecraft.world.entity | Register vanilla entity ids |
+| EntityTypes | net.minecraft.world.entity | Register vanilla entities |
+| ModelLayers | net.minecraft.client.model.geom | Register vanilla model layers |
 
 ## Tags
-### ItemTags
-Register vanilla item tags.
-* `net.minecraft.tags`
-### BlockTags
-Register vanilla block tags.
-* `net.minecraft.tags`
+| Class | Package | Description |
+| --- | --- | --- |
+| ItemTags | net.minecraft.tags | Register vanilla item tags |
+| BlockTags | net.minecraft.tags | Register vanilla block tags |
 
 ## Other
-### VillagerTrades
-Register vanilla villager trades.
-* `net.minecraft.world.item.trading`
+| Class | Package | Description |
+| --- | --- | --- |
+| VillagerTrades | net.minecraft.world.item.trading | Register vanilla villager trades |
 
 ## Generators
-### ItemModelGenerators
-Generate vanilla item model.
-* `net.minecraft.client.data.models`
-### BlockModelGenerators
-Generate vanilla block model.
-* `net.minecraft.client.data.models`
-### VanillaRecipeProvider
-Generate vanilla Recipe.
-* `net.minecraft.data.recipes.packs`
-### VanillaBlockLoot
-Generate vanilla block loot table.
-* `net.minecraft.data.loot.packs`
-### VanillaItemTagsProvider
-Generate vanilla item tags.
-* `net.minecraft.data.tags`
-### VanillaBlockItemTagsProvider
-Generate vanilla block item tags.
-* `net.minecraft.data.tags`
-### VillagerTradesTagsProvider
-Generate vanilla villager trads tags.
-* `net.minecraft.data.tags`
-### CreativeModeTabs
-Generate vanilla creative mode tab.
-* `net.minecraft.world.item`
+| Class | Package | Description |
+| --- | --- | --- |
+| ItemModelGenerators | net.minecraft.client.data.models | Generate vanilla item models |
+| BlockModelGenerators | net.minecraft.client.data.models | Generate vanilla block models |
+| VanillaRecipeProvider | net.minecraft.data.recipes.packs | Generate vanilla recipes |
+| VanillaBlockLoot | net.minecraft.data.loot.packs | Generate vanilla block loot tables |
+| VanillaItemTagsProvider | net.minecraft.data.tags | Generate vanilla item tags |
+| VanillaBlockItemTagsProvider | net.minecraft.data.tags | Generate vanilla block item tags |
+| VillagerTradesTagsProvider | net.minecraft.data.tags | Generate vanilla villager trades tags |
+| CreativeModeTabs | net.minecraft.world.item | Generate vanilla creative mode tabs |
 
 ## Components
-### DataComponents
-Register vanilla components.
-* `net.minecraft.core.component`
+| Class | Package | Description |
+| --- | --- | --- |
+| DataComponents | net.minecraft.core.component | Register vanilla components |
