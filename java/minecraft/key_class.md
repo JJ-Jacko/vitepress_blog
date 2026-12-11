@@ -1,10 +1,10 @@
-## Items
+## Item
 | Class | Package | Description |
 | --- | --- | --- |
 | ItemIds | net.minecraft.references | Register vanilla items ids |
 | Items | net.minecraft.world.item | Register vanilla items |
 
-## Blocks
+## Block
 | Class | Package | Description |
 | --- | --- | --- |
 | BlockItemIds | net.minecraft.references | Register vanilla block items ids |
@@ -16,14 +16,14 @@
     such as water, lava, and fire.
 :::
 
-## Entities
+## Entity
 | Class | Package | Description |
 | --- | --- | --- |
 | EntityTypeIds | net.minecraft.world.entity | Register vanilla entity ids |
 | EntityTypes | net.minecraft.world.entity | Register vanilla entities |
 | ModelLayers | net.minecraft.client.model.geom | Register vanilla model layers |
 
-## Tags
+## Tag
 | Class | Package | Description |
 | --- | --- | --- |
 | ItemTags | net.minecraft.tags | Register vanilla item tags |
@@ -34,7 +34,7 @@
 | --- | --- | --- |
 | VillagerTrades | net.minecraft.world.item.trading | Register vanilla villager trades |
 
-## Generators
+## Generator
 | Class | Package | Description |
 | --- | --- | --- |
 | ItemModelGenerators | net.minecraft.client.data.models | Generate vanilla item models |
@@ -46,7 +46,7 @@
 | VillagerTradesTagsProvider | net.minecraft.data.tags | Generate vanilla villager trades tags |
 | CreativeModeTabs | net.minecraft.world.item | Generate vanilla creative mode tabs |
 
-## Components
+## Component
 | Class | Package | Description |
 | --- | --- | --- |
 | DataComponents | net.minecraft.core.component | Register vanilla components |
