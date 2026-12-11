@@ -44,6 +44,12 @@
     box-shadow: inset 0 -1px 0 var(--vp-c-divider);
 }
 
+/* Single line for post `java.minecraft.key_class` */
+.vp-doc[class*="java_minecraft_key_class"] table th,
+.vp-doc[class*="java_minecraft_key_class"] table td {
+    white-space: nowrap;
+}
+
 /* `explore` page */
 .explore-message {
     text-align: center;
