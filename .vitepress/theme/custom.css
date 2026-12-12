@@ -26,6 +26,12 @@
         "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
+*,
+*::-webkit-scrollbar {
+    scrollbar-color: var(--vp-c-gray-1) transparent;
+    scrollbar-width: thin;
+}
+
 .article-meta-title {
     text-align: center;
     margin: 0rem 1rem 1rem 1rem;
