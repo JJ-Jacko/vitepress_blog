@@ -41,16 +41,16 @@
 ## 生成器
 | 模組類別 | 原版類別 | 原版套件 | 描述 |
 | --- | --- | --- | --- |
-| TMItemModelGenerators | ItemModelGenerators | net.minecraft.client.data.models | 生成物品模型 |
-| TMBlockModelGenerators | BlockModelGenerators | net.minecraft.client.data.models | 生成方塊模型 |
-| TMVanillaRecipeProvider | VanillaRecipeProvider | net.minecraft.data.recipes.packs | 生成配方 |
-| TMVanillaBlockLoot | VanillaBlockLoot | net.minecraft.data.loot.packs | 生成方塊戰利品表 |
-| TMVanillaItemTagsProvider | VanillaItemTagsProvider | net.minecraft.data.tags | 生成物品標籤 |
-| TMVanillaBlockItemTagsProvider | VanillaBlockItemTagsProvider | net.minecraft.data.tags | 生成方塊物品標籤 |
+| TMModelProvider.generateItemModels() | ItemModelGenerators | net.minecraft.client.data.models | 生成物品模型 |
+| TMModelProvider.generateBlockStateModels() | BlockModelGenerators | net.minecraft.client.data.models | 生成方塊模型 |
+| TMRecipeProvider | VanillaRecipeProvider | net.minecraft.data.recipes.packs | 生成配方 |
+| TMBlockLoot | VanillaBlockLoot | net.minecraft.data.loot.packs | 生成方塊戰利品表 |
+| TMItemTagsProvider | VanillaItemTagsProvider | net.minecraft.data.tags | 生成物品標籤 |
+| TMBlockItemTagsProvider | VanillaBlockItemTagsProvider | net.minecraft.data.tags | 生成方塊物品標籤 |
 | TMVillagerTradesTagsProvider | VillagerTradesTagsProvider | net.minecraft.data.tags | 生成村民交易標籤 |
 | TMCreativeModeTabs | CreativeModeTabs | net.minecraft.world.item | 生成創造模式物品欄 |
 
 ## 元件
 | 模組類別 | 原版類別 | 原版套件 | 描述 |
 | --- | --- | --- | --- |
-| TMDataComponents | DataComponents | net.minecraft.core.component | 註冊元件 |
+| TMComponents | DataComponents | net.minecraft.core.component | 註冊元件 |

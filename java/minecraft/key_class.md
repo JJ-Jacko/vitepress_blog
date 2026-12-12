@@ -41,16 +41,16 @@ This section compares the key classes in vanilla Minecraft with their counterpar
 ## Generator
 | Mod Class | Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- | --- |
-| TMItemModelGenerators | ItemModelGenerators | net.minecraft.client.data.models | Generate item models |
-| TMBlockModelGenerators | BlockModelGenerators | net.minecraft.client.data.models | Generate block models |
-| TMVanillaRecipeProvider | VanillaRecipeProvider | net.minecraft.data.recipes.packs | Generate recipes |
-| TMVanillaBlockLoot | VanillaBlockLoot | net.minecraft.data.loot.packs | Generate block loot tables |
-| TMVanillaItemTagsProvider | VanillaItemTagsProvider | net.minecraft.data.tags | Generate item tags |
-| TMVanillaBlockItemTagsProvider | VanillaBlockItemTagsProvider | net.minecraft.data.tags | Generate block item tags |
+| TMModelProvider.generateItemModels() | ItemModelGenerators | net.minecraft.client.data.models | Generate item models |
+| TMModelProvider.generateBlockStateModels() | BlockModelGenerators | net.minecraft.client.data.models | Generate block models |
+| TMRecipeProvider | VanillaRecipeProvider | net.minecraft.data.recipes.packs | Generate recipes |
+| TMBlockLoot | VanillaBlockLoot | net.minecraft.data.loot.packs | Generate block loot tables |
+| TMItemTagsProvider | VanillaItemTagsProvider | net.minecraft.data.tags | Generate item tags |
+| TMBlockItemTagsProvider | VanillaBlockItemTagsProvider | net.minecraft.data.tags | Generate block item tags |
 | TMVillagerTradesTagsProvider | VillagerTradesTagsProvider | net.minecraft.data.tags | Generate villager trades tags |
 | TMCreativeModeTabs | CreativeModeTabs | net.minecraft.world.item | Generate creative mode tabs |
 
 ## Component
 | Mod Class | Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- | --- |
-| TMDataComponents | DataComponents | net.minecraft.core.component | Register components |
+| TMComponents | DataComponents | net.minecraft.core.component | Register components |
