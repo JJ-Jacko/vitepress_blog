@@ -39,7 +39,7 @@
 | TMVillagerTrades | VillagerTrades | net.minecraft.world.item.trading | 註冊村民交易 |
 
 ## 生成器
-| 模組類別 | 原版類別 | 原版套件 | 描述 |
+| 模組類別 / 方法 | 原版類別 | 原版套件 | 描述 |
 | --- | --- | --- | --- |
 | TMModelProvider.generateItemModels() | ItemModelGenerators | net.minecraft.client.data.models | 生成物品模型 |
 | TMModelProvider.generateBlockStateModels() | BlockModelGenerators | net.minecraft.client.data.models | 生成方塊模型 |

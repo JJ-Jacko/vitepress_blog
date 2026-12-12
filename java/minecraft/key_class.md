@@ -39,7 +39,7 @@ This section compares the key classes in vanilla Minecraft with their counterpar
 | TMVillagerTrades | VillagerTrades | net.minecraft.world.item.trading | Register villager trades |
 
 ## Generator
-| Mod Class | Vanilla Class | Vanilla Package | Description |
+| Mod Class / Method | Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- | --- |
 | TMModelProvider.generateItemModels() | ItemModelGenerators | net.minecraft.client.data.models | Generate item models |
 | TMModelProvider.generateBlockStateModels() | BlockModelGenerators | net.minecraft.client.data.models | Generate block models |
