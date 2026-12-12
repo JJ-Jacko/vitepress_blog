@@ -19,11 +19,13 @@
 :::
 
 ## 實體
-| 模組類別 | 原版類別 | 原版套件 | 描述 |
+| 模組類別 / 方法 | 原版類別 | 原版套件 | 描述 |
 | --- | --- | --- | --- |
 | TMEntityIds | EntityTypeIds | net.minecraft.world.entity | 註冊實體的 ID |
 | TMEntities | EntityTypes | net.minecraft.world.entity | 註冊實體 |
 | TMModelLayers | ModelLayers | net.minecraft.client.model.geom | 註冊模型圖層 |
+| TMClient.registerEntityRenderers() | EntityRenderers | net.minecraft.client.renderer.entity | 註冊實體渲染器 |
+| TMClient.registerLayerDefinitions() | LayerDefinitions | net.minecraft.client.model.geom | 註冊實體圖層 |
 
 ## 標籤
 | 模組類別 | 原版類別 | 原版套件 | 描述 |

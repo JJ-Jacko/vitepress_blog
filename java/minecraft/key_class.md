@@ -19,11 +19,13 @@ This section compares the key classes in vanilla Minecraft with their counterpar
 :::
 
 ## Entity
-| Mod Class | Vanilla Class | Vanilla Package | Description |
+| Mod Class / Method | Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- | --- |
 | TMEntityIds | EntityTypeIds | net.minecraft.world.entity | Register entity ids |
 | TMEntities | EntityTypes | net.minecraft.world.entity | Register entities |
 | TMModelLayers | ModelLayers | net.minecraft.client.model.geom | Register model layers |
+| TMClient.registerEntityRenderers() | EntityRenderers | net.minecraft.client.renderer.entity | Register entity renderers |
+| TMClient.registerLayerDefinitions() | LayerDefinitions | net.minecraft.client.model.geom | Register entity layers |
 
 ## Tag
 | Mod Class | Vanilla Class | Vanilla Package | Description |

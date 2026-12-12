@@ -19,11 +19,13 @@
 :::
 
 ## 实体
-| 模组类 | 原版类 | 原版包名 | 描述 |
+| 模组类 / 方法 | 原版类 | 原版包名 | 描述 |
 | --- | --- | --- | --- |
 | TMEntityIds | EntityTypeIds | net.minecraft.world.entity | 注册实体的 ID |
 | TMEntities | EntityTypes | net.minecraft.world.entity | 注册实体 |
 | TMModelLayers | ModelLayers | net.minecraft.client.model.geom | 注册模型图层 |
+| TMClient.registerEntityRenderers() | EntityRenderers | net.minecraft.client.renderer.entity | 注册实体渲染器 |
+| TMClient.registerLayerDefinitions() | LayerDefinitions | net.minecraft.client.model.geom | 注册实体图层 |
 
 ## 标签
 | 模组类 | 原版类 | 原版包名 | 描述 |
