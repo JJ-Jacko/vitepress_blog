@@ -27,6 +27,11 @@ This section compares the key classes in vanilla Minecraft with their counterpar
 | TMClient.registerEntityRenderers() | EntityRenderers | net.minecraft.client.renderer.entity | Register entity renderers |
 | TMClient.registerLayerDefinitions() | LayerDefinitions | net.minecraft.client.model.geom | Register entity layers |
 
+## Sound
+| Mod Class | Vanilla Class | Vanilla Package | Description |
+| --- | --- | --- | --- |
+| TMSounds | SoundEvents | net.minecraft.sounds | Register sound events |
+
 ## Tag
 | Mod Class | Vanilla Class | Vanilla Package | Description |
 | --- | --- | --- | --- |

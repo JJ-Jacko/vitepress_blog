@@ -27,6 +27,11 @@
 | TMClient.registerEntityRenderers() | EntityRenderers | net.minecraft.client.renderer.entity | 注册实体渲染器 |
 | TMClient.registerLayerDefinitions() | LayerDefinitions | net.minecraft.client.model.geom | 注册实体图层 |
 
+## 音效
+| 模组类 | 原版类 | 原版包名 | 描述 |
+| --- | --- | --- | --- |
+| TMSounds | SoundEvents | net.minecraft.sounds | 注册音效事件 |
+
 ## 标签
 | 模组类 | 原版类 | 原版包名 | 描述 |
 | --- | --- | --- | --- |
