@@ -12,6 +12,17 @@ sudo apt install openjdk-21-jdk
 ```sh
 sudo apt install openjdk-25-jdk
 ```
+### Install Source
+```sh
+sudo apt install openjdk-21-source
+```
+```sh
+sudo apt install openjdk-25-source
+```
+::: warning
+If you do not install the source package, you cannot view Java source code
+when developing in VS Code.
+:::
 ### Switch Java version
 ```sh
 sudo update-alternatives --config java

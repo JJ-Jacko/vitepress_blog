@@ -12,6 +12,16 @@ sudo apt install openjdk-21-jdk
 ```sh
 sudo apt install openjdk-25-jdk
 ```
+### 安装源码包
+```sh
+sudo apt install openjdk-21-source
+```
+```sh
+sudo apt install openjdk-25-source
+```
+::: warning
+如果未安装源码包，在 VS Code 中开发 Java 程序时无法查看源代码。
+:::
 ### 切换 Java 版本
 ```sh
 sudo update-alternatives --config java
